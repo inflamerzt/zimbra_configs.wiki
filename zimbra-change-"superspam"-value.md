@@ -1,6 +1,9 @@
 su - zimbra
+
 zmprov mcf zimbraAmavisFinalSpamDestiny D_PASS
+
 zmprov ms <mta server> zimbraAmavisFinalSpamDestiny D_PASS
+
 zmcontrol restart
 
 Choose from these values:
